@@ -1,0 +1,27 @@
+
+CREATE TABLE CART_ITEMS (
+    CartID INT,
+    ProductID INT,
+    Quantity INT,
+    AddedDate DATETIME
+);
+
+INSERT INTO CART_ITEMS (CartID, ProductID, Quantity, AddedDate)
+VALUES (101, 50, 1, '2026-05-07 09:00:00');
+
+SELECT ProductID, Quantity, AddedDate 
+FROM CART_ITEMS 
+WHERE CartID = 101;
+
+UPDATE CART_ITEMS 
+SET Quantity = 5 
+WHERE CartID = 101 
+AND ProductID = 50 
+AND 5 > 0;
+
+DELETE FROM CART_ITEMS 
+WHERE CartID = 101 
+AND ProductID = 50;
+
+
+SELECT * FROM CART_ITEMS;
